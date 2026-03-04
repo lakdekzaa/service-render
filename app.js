@@ -37,6 +37,10 @@ const productSchema = new mongoose.Schema({
 
 const Product = mongoose.model('Product', productSchema);
 
+app.get('/', (req,res)=> {
+    res.send('welcome to lakdekza API Server running')
+})
+
 app.post('/product', async (req, res) => {
     try {
         const newProduct = new Product(req.body); 
